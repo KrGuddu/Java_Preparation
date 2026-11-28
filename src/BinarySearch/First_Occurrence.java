@@ -1,4 +1,5 @@
-// https://www.geeksforgeeks.org/problems/binary-search-1587115620/1
+//1st method: Iterative Binary Search (2-pointers)    [TC = O(log n), SC = O(1)]    =>Best
+//2nd method: Recursion\First_Occurrence
 
 package BinarySearch;
 
