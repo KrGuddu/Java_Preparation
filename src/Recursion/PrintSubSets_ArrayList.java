@@ -1,5 +1,8 @@
+//Approach: Pick / Skip (Recursion + Backtracking)
+
 package Recursion;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class PrintSubSets_ArrayList {
@@ -7,6 +10,7 @@ public class PrintSubSets_ArrayList {
         String s = "abc";
         List<String> list = new ArrayList<>();
         subsets("", s, 0, list);
+        Collections.sort(list);         //used to sort arraylist or return in lexicographical order
         System.out.println(list);
     }
     private static void subsets(String ans, String s, int idx, List<String> list){
