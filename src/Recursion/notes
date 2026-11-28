@@ -60,3 +60,47 @@ Sum of cubes of natural numbers(1^3 +2^3 +3^3 +...+ (n-2)^3 + (n-1)^3 +n^3) : [n
 ------------------------------- gcd -------------------------
 jab kisi problem ko solve karne ke liye required parameters na ho to helper function(jisme savi required parameters honge) ki help se uss problem ko solve karte hai.
 Que: kaise identify kare kisme helper function ki need hai aur kisme nhi?
+
+
+---------------------------------- String vs Array vs ArrayList ----------------------
+Java is always pass-by-value, including arrays, Strings and ArrayLists.
+
+1. String
+- String is an object and is passed by value.
+- The value copied is the object reference.
+- String is immutable, so its content cannot be modified after creation.
+
+2. Array
+- Primitive arrays and object arrays are passed by value (copied reference).
+- We can modify array elements inside a method, and changes reflect in the original array.
+
+3. ArrayList
+- ArrayList is an object and is passed by value (copied reference).
+- We can modify its elements using add(), remove(), set(), etc., and changes reflect in the original ArrayList.
+
+4. Character Array vs String
+- char[] is mutable.
+- String is immutable.
+- Both are passed by value (copied reference when they are objects).
+
+5. ArrayList Creation
+Both approaches are valid:
+// Using ArrayList
+ArrayList<String> list1 = new ArrayList<>();
+
+// Using List (Interface)
+List<String> list2 = new ArrayList<>();
+
+- List is an interface, whereas ArrayList is a class.
+
+# Quick Comparison
+Data Type	Mutable?	            Java Passing Mechanism
+String	    No	                    Pass by value
+char[]	    Yes	                    Pass by value (reference copied)
+String[]	Yes(array elements)	    Pass by value (reference copied)
+ArrayList	Yes	                    Pass by value (reference copied)
+
+# Important Interview Concept
+Remember this one statement: Java is always Pass by Value. For objects, Java passes a copy of the reference value, not the actual object or its reference by reference.
+
+This is the technically correct explanation.

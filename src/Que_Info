@@ -296,10 +296,10 @@ Solve que Note page 10
 1. Function_Calling_Itself
 2. LocalVariables
    GlobalVariables
-3. NToOne   +
-   OneToN   *
+3. NToOne       +
+   OneToN       *
    Increasing_Decreasing    **
-4. Factorial                               [https://www.geeksforgeeks.org/problems/factorial5739/1]
+4. Factorial                                  [https://www.geeksforgeeks.org/problems/factorial5739/1]
 5. 1. Power_Linear     *
    2. Reverse          *
    3. Raise to Power of Its Own Reverse    ** [https://www.geeksforgeeks.org/problems/power-of-numbers-1587115620/1]
@@ -313,21 +313,21 @@ Solve que Note page 10
 
 Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve karo
 ------------------------------------ Videos No: 13th --------------------------------
-10. LC 62 Unique paths            [TLE Error b/q of TC:O(2^{m+n})]        =>In DP
-                                  [https://www.geeksforgeeks.org/problems/number-of-paths0926/1]
-11. RecursionOnArrays   *
-    ElementExist => linear search on recursion          =>https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1
-12. LC 704. Binary Search       =>Binary Search on recursion
-    First_Occurrence.            [https://www.geeksforgeeks.org/problems/binary-search-1587115620/1]       =>H.W.
-    reverse an array using recursion.       ==>> 1:03:30           =>H.W.
+10. LC 62 Unique paths                      [TLE Error b/q of TC:O(2^{m+n})]        =>In DP
+                                            [https://www.geeksforgeeks.org/problems/number-of-paths0926/1]
+11. RecursionOnArrays       *
+    ElementExist =>linear search on recursion          [https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1]
+12. LC 704. Binary Search    =>[Binary Search on recursion]
+    First_Occurrence.         *             [https://www.geeksforgeeks.org/problems/binary-search-1587115620/1]
+    reverse an array using recursion.     * [https://www.geeksforgeeks.org/problems/reverse-an-array/1]  ==>> 1:03:30
 13. StringsBasicsMore
-14. PrintSubSets
-    PrintSubSets_ArrayList  [or, Power Set]      [https://www.geeksforgeeks.org/problems/power-set4302/1]
-    Subset Sums             [https://www.geeksforgeeks.org/problems/subset-sums2234/1]             ==>1:43:40  =>H.w.
-    [LC 78. Subsets]
+14. PrintSubSets    *
+    PrintSubSets_ArrayList  [or, Power Set]  **    [https://www.geeksforgeeks.org/problems/power-set4302/1]
+    Subsets         **                      [LC 78. Subsets]
+    SubsetSums       **                     [https://www.geeksforgeeks.org/problems/subset-sums2234/1]             ==>1:43:40
 15. LC 22. Generate Parentheses         ***         TC: O(2^n)
 16. PreInPost           ****
-17. TowerOfHanoi          ***         [https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1]
+17. TowerOfHanoi          ***           [https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1]
 18. Look_And_Say_Pattern      **        [https://www.geeksforgeeks.org/problems/decode-the-pattern1138/1]      => H.W.
 
 
