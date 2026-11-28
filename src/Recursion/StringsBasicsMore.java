@@ -34,8 +34,13 @@ public class StringsBasicsMore {
 }
 
 
-/*
+/* Disclamer: See recursion\notes
+Note: String always used passby value, but ArrayList of String is used pass by reference
 Note: character array is pass by reference, but character string is not pass by reference.
       string ki array (array of string) and string ki arraylist (arraylist of string) pass by reference hoti hai
 Note: we can create an arraylist using ArrayList or List method.
+
+Note: String is an object and is passed by value.
+      ArrayList is an object and is passed by value (copied reference).
+
  */
