@@ -1,4 +1,12 @@
 //Important questions for interview
+/*
+Time Complexity: O(n × Cₙ)
+Auxiliary Space: O(n²)
+Output Space   : O(n × Cₙ)
+
+Note: If we use StringBuilder with backtracking (append() and deleteCharAt()), auxiliary space becomes O(n) instead of O(n²), excluding the output list.
+Our current solution is logically correct.
+ */
 
 package Recursion;
 import java.util.ArrayList;
@@ -10,8 +18,8 @@ public class Generate_Parentheses {
             ans.add(s);
             return;
         }
-        if(l < n) generate(n, l+1, r, s+"(", ans);
-        if(r < l) generate(n, l, r+1, s+")", ans);
+        if(l < n) generate(n, l+1, r, s+"(", ans);      //jab tak left bracket n ke equal na ho jaye tabtak kam krte rho.
+        if(r < l) generate(n, l, r+1, s+")", ans);      //jaba tak no. of right bracket, left bracket se bahar na nikal jaye tab tak kam karte rho.
     }
 
     public List<String> generateParenthesis(int n) {
@@ -21,3 +29,17 @@ public class Generate_Parentheses {
         return ans;
     }
 }
+
+
+/*
+- Total possible valid combinations = Catalan Number.
+- Formula: C_n = (2n)! / (n+1)! * n!
+- Each combination contains n opening and n closing parentheses.
+Ex:
+n=1	=> 1
+n=2	=> 2
+n=3	=> 5
+n=4	=> 14
+n=5	=> 42
+n=6	=> 132
+ */
