@@ -31,7 +31,6 @@ public class Generate_Parentheses {
 }
 
 
-
 /*
 - Total possible valid combinations = Catalan Number.
 - Formula: C_n = (2n)! / (n+1)! * n!
