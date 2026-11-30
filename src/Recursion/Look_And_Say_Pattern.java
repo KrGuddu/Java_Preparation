@@ -44,7 +44,6 @@ public class Look_And_Say_Pattern {
     }
 }
 
-
 /*
 Approach: String concatenation
 TC: Exponential
