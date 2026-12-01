@@ -542,6 +542,7 @@ https://www.geeksforgeeks.org/problems/perfect-binary-tree/1
 
 
 ============================================== 23. Binary Search Tree (BST) =======================================================
+---------------------------------------------------- Part 1 ---------------------------------------------------
 1. MinMaxInBST                      [https://www.geeksforgeeks.org/problems/minimum-element-in-bst/1]
                                     []
 2. SearchInBST                      [https://www.geeksforgeeks.org/problems/search-a-node-in-bst/1]
@@ -561,17 +562,32 @@ https://www.geeksforgeeks.org/problems/perfect-binary-tree/1
 9. ArrayToBST                       [https://www.geeksforgeeks.org/problems/array-to-bst4443/1]
                                     [LC.108. Convert Sorted Array to Binary Search Tree]        =>Using Array
                                     [LC.109. Convert Sorted List to Binary Search Tree]         =>using LinkedList      =>
-10. CheckForBST     => see again
-
-
-
 
 return type is pair
-
-
 1:38:00
 Start from 14:30:00
+---------------------------------------------------- Part 2 ---------------------------------------------------
+10. CheckForBST     => see again[Specially 25:00 - 40:00]    [https://www.geeksforgeeks.org/problems/check-for-bst/1]
+11. LargestBSTSubtreeInBT           [https://www.geeksforgeeks.org/problems/largest-bst/1]
+12. 1:10:00-1:24:00
+13. InorderTraversal_ByMorrisTraversal      ***     [https://www.geeksforgeeks.org/problems/inorder-traversal/1]
+    Note: Inorder ke jitne v questions hai(like BST to GST, check for bst, etc) unn savi questions ko Morris se solve karo which is in AS:O(1) space.
+    CheckForBST_ByMorrisTraversal       [https://www.geeksforgeeks.org/problems/check-for-bst/1]
+    FlattenBTtoLL_ByMorris        [https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1]
+14. DeleteFromBST      **         [https://www.geeksforgeeks.org/problems/delete-a-node-from-bst/1]
+                                  [LC.450. Delete Node in a BST]
+15.
 
+
+
+
+leaf node is also a BST of BT
+49.35  =>H.W.
+1:4:00-1:5:00 => for notes & code
+1:8:00 => Imp que hints
+LC 1373 : 2:55:40
+
+start from 2:24:56
 
 =====================================================================================================
 Important question must do it:-
