@@ -23,21 +23,36 @@ public class Missing_Number_LC268 {
         int i = 0;
         int n = arr.length;
 
+        // Step 1: Cyclic Sort: Har element ko uske correct index par place karna hai. Example: Number 2 should be at index 2.
         while (i < n) {
+            // Condition 1: arr[i] < n
+            // Check whether current element represents a valid index. Valid indexes: 0 to n-1.
+            // Number n ka correct index array ke bahar hai, isliye usko skip karenge.
+
+            // Condition 2: arr[i] != arr[arr[i]]
+            // Check whether element is already at its correct position.
+            // Agar dono equal hain, toh swap karne ki zarurat nahi hai.
+
             if (arr[i] < n && arr[i] != arr[arr[i]]) {
+                // Current element ka correct index. [LC 268 mein number aur index same hote hain].
                 int idx = arr[i];
 
+                // Swap current element with its correct position.
                 int temp = arr[i];
                 arr[i] = arr[idx];
                 arr[idx] = temp;
+                // Important: Swap ke baad i++ nahi karenge. Kyunki current index par naya element aaya hai. Usko bhi correct position par place karna hai.
             }
-            else i++;
+            else i++;                       // Element already correct hai, ya element n hai (out of index range). Isliye next index par move karenge.
         }
+
+        // Step 2: Find the missing number. Sorting ke baad har index par same number hona chahiye.
         for (i = 0; i < n; i++) {
-            if (arr[i] != i) return i;
+            if (arr[i] != i) return i;      // Agar index aur element match nahi karte, toh current index hi missing number hai.
         }
-        return n;
+        return n;                           // Agar saare elements correct positions par hain, toh last number n missing hai.
     }
+
 }
 
 
