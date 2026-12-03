@@ -1,5 +1,4 @@
 package Sorting.CyclicSort;
-
 import java.util.ArrayList;
 
 public class Duplicates_In_Limited_Range_Array {
@@ -13,7 +12,7 @@ public class Duplicates_In_Limited_Range_Array {
             else swap(arr,i,rightIdx);
         }
         for(i=0;i<n;i++){
-            if(arr[i] != i+1) ans.add(arr[i]);
+            if(arr[i] != i+1) ans.add(arr[i]);      //Remember, in LC 448 added (i + 1)
         }
         return ans;
     }
@@ -23,7 +22,6 @@ public class Duplicates_In_Limited_Range_Array {
         arr[j] = temp;
     }
 }
-
 
 
 //Note: cycle sort is mandatory in this problem (Best method). Without cycle sort can't solve in O(n) or O(1).
