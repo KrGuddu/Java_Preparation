@@ -5,21 +5,26 @@ public class Missing_In_Array {
        It Modifies input array
        Integer overflow risk is low    */
     int missingNum(int arr[]) {
-        int n=1 + arr.length;       //1 to n
-        int i=0;        //For index starting from 0
-        while(i<arr.length){
-            if(arr[i] == i+1 || arr[i]==n) i++;
-            else{
-                int idx = arr[i]-1;
-                swap(arr, i, idx);
+        int n = arr.length + 1;
+        int i = 0;
+
+        // Step 1: Cyclic Sort
+        while (i < arr.length) {
+            if (arr[i] == i + 1 || arr[i] == n) i++;    // Case 1: Element is already at correct index.
+            else {                                      // Case 2: Element is n, whose correct index is outside the array.
+                int idx = arr[i] - 1;                   // Calculate the correct index of current element.
+                swap(arr, i, idx);                      // Place element at its correct position.
+                                                        // Do not increment i (i.e.: i++) because the new element(it will get after swapping) at index i still needs to be checked.
             }
         }
-        for (i=0; i<arr.length; i++){       //This loop are run after while loop and used to check is all elements are sorted or not. if all elements are sorted then fine, if not sorted then the unsorted element are the missing number of the array.
-            if(arr[i] != i+1) return i+1;
+        // Step 2: Find the missing number.
+        for (i = 0; i < arr.length; i++) {
+            if (arr[i] != i + 1) return i + 1;          // If actual element doesn't match expected element, then expected element is missing.
         }
-        return n;
+        return n;                                       // If all positions are correct, last number is missing, so return it.
     }
-    private void swap(int[] arr, int i, int idx){
+
+    private void swap(int[] arr, int i, int idx) {
         int temp = arr[i];
         arr[i] = arr[idx];
         arr[idx] = temp;
