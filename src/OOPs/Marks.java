@@ -20,6 +20,7 @@
 //        StudentData s1 = new StudentData(arr);
 //        s1.marks[0] = 40;
 //        System.out.println(arr[0]);
+////        System.out.println(s1.marks[0]);
 //
 //        StudentData s2 = new StudentData(2);
 //
