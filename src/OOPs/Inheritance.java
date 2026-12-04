@@ -34,7 +34,6 @@ public class Inheritance {
 }
 
 
-
 /*
 📂 Types of Inheritance Supported in Java: Java categorizes inheritance into different types based on how classes interact:
 [1] (https://www.geeksforgeeks.org/java/inheritance-in-java/)
