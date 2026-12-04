@@ -347,16 +347,16 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 4. SetMismatch                               [LC.645. Set Mismatch]
    LC.287. Find the Duplicate Number    **   =>Related to LC.645
 5. LC.41. First Missing Positive        *
-   Smallest Positive Missing                 [https://www.geeksforgeeks.org/problems/smallest-positive-missing-number-1587115621/1]
+   Smallest Positive Missing            *    [https://www.geeksforgeeks.org/problems/smallest-positive-missing-number-1587115621/1]
 6.
 
-=>Must Revise again cyclic sort questions
+=>Must Revise again all cyclic sort questions
 =========================================== 16th (OOPs) ====================================================
 1. UserDefinedDataType
 2. PassingClassesToMethods
-3. PolyMorphism
-4. PrivateKeyword_1.java
-   PrivateKeyword_getter_setter.java
+3. PolyMorphism                             #
+4. PrivateKeyword_1.java                    *
+   PrivateKeyword_getter_setter.java            =>revise from here
 5. StringBuilder_Input
 6. Method_Overloading
 7. Constructors
@@ -365,9 +365,9 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 9. RevisionOOPS
    RevisionOOPS_2
 10. FinalAndStatic.java
-11. ComplexNumberClass          ==>H.W.
-12. Fraction_In_Opps            ==>H.W.
-13. Inheritance
+11. ComplexNumberClass   *       ==>H.W.
+12. Fraction_In_Opps     *       ==>H.W.
+13. Inheritance          *
 
 
 
