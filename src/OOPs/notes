@@ -1,0 +1,5 @@
+Objects are real life entities and class is a blueprint.
+Scanner is a class
+sc is an object
+Note: In Java primitive datatype (like: integer) is pass-by-value not pass byReference.
+Que: what about non-primitive datatype?
