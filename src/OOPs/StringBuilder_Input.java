@@ -10,3 +10,6 @@ public class StringBuilder_Input {
         System.out.println(sb);
     }
 }
+
+
+//sc.nextLine() reads an entire line of text input (including spaces) as a String until the user presses the Enter key.

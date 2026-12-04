@@ -25,10 +25,10 @@ public class PassingClassesToMethods {
         change(c);
 
         System.out.println(c.seats);
-        c.print();      //Agar kisi particular object ki sari details print karani ho to method create karke print kar skte hai.
+        c.print();                              //Agar kisi particular object ki sari details print karani ho to method create karke print kar skte hai.
     }
 
     public static void change(Car c) {          //Note: Agar c ki jagah x kar de to v same things hi hogi (Means: same object(Car) ko hi point karega, koe new object create nhi hoga.)
-        c.seats = 4;        //Object ko function me bhejta hu to wo pass by reference hota hai.
-    }                                                   //Agar ye private hota to bahar use nhi kar skte hai.
+        c.seats = 4;                            //Object ko function me bhejta hu to wo pass by reference hota hai.
+    }                                           //Agar ye private hota to bahar use nhi kar skte hai.
 }
