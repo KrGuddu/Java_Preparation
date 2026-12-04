@@ -2,35 +2,35 @@ package OOPs;
 import java.util.Scanner;
 
 class Students{
-    //When all are public
+//    //When all are public
 //    String name;          // null
 //    int rno;              // 0
 //    double cgpa;          // 0.0
 //    void print(){         // getter
 //        System.out.println(name+" "+cgpa+" "+rno);
 //    }
-
-    //When any variable is private
-//    String name; // null
-//    private int rno; // 0
-//    double cgpa; // 0.0
-//    void print(){ // getter
+//
+//    //When any variable is private
+//    String name;        // null
+//    private int rno;    // 0
+//    double cgpa;        // 0.0
+//    void print(){       // getter
 //        System.out.println(name+" "+cgpa+" "+rno);
 //    }
-
-    //When method is private
-//    String name; // null
-//    int rno; // 0
-//    double cgpa; // 0.0
-//    private void print(){ // getter
+//
+//    //When method is private
+//    String name;                // null
+//    int rno;                    // 0
+//    double cgpa;                // 0.0
+//    private void print(){       // getter
 //        System.out.println(name+" "+cgpa+" "+rno);
 //    }
 
     //If method is private but i want to access of private method so need to create an another method and then call private method inside this method. And then call it in Main method.
-    String name; // null
-    int rno; // 0
-    double cgpa; // 0.0
-    private void print(){ // getter
+    String name;                // null
+    int rno;                    // 0
+    double cgpa;                // 0.0
+    private void print(){       // getter
         System.out.println(name+" "+cgpa+" "+rno);
     }
     void p(){
@@ -38,15 +38,14 @@ class Students{
     }
 
 
-
-//    private void print(){ // getter
+//    private void print(){     // getter                   =>Doubt
 //        System.out.println(name+" "+cgpa+" "+rno);
 //    }
-//
 //    void p(){
 //        void();
 //    }
 }
+
 public class PrivateKeyword_1 {
     public static void main(String[] args) {
         Students s1 = new Students();
@@ -60,7 +59,6 @@ public class PrivateKeyword_1 {
 
 
 //        s1.print();     //Not Accessible: print() method has private access
-
         s1.p();     //Accessible    //o/p: Hemant 8.9 45
 
 
