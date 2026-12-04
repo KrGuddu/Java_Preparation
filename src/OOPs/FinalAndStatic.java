@@ -20,7 +20,7 @@ package OOPs;
 
 //================================= static variable ==============================
 //Static: means, shareable variable. static keyword na lagane se kahi v shareable nhi hogi.
-class Cricketer{            //yaha par final lagane se class immutable ban jayega.
+class Cricketer {            //yaha par final lagane se class immutable ban jayega.
     static String country = "NZ";
     int runs;
     String name;
@@ -38,6 +38,7 @@ public class FinalAndStatic {
         System.out.println(Cricketer.country);
         Cricketer c1 = new Cricketer();
         c1.country = "India";       //in static variable we can change/assign value.
+//        System.out.println(c1.country);
         Cricketer c2 = new Cricketer();
         System.out.println(c2.country);     //o/p is India b/q c1.country = "India"; is change country name in static variable.
 //        c2.greet();
