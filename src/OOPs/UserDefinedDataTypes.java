@@ -1,32 +1,32 @@
 package OOPs;
 import java.util.Scanner;
 /*
-//Note: class ko same folder/package ke under kahi se v access kar skte hai. Ex: same class me (means, main method ke sibling ke form me), class ke bahar like UserDefinedDataTypes ke sibling ke form me, without public, without static se v kar skte hai. And same folder ke under se v access kar skte hai (like PassingClassesToMethods).
+Note: class ko same folder/package ke under kahi se v access kar skte hai. Ex: same class me (means, main method ke sibling ke form me), class ke bahar like UserDefinedDataTypes ke sibling ke form me, without public, without static se v kar skte hai. And same folder ke under se v access kar skte hai (like PassingClassesToMethods).
     //Ye v kar skte hai
-//public static class Student{ // khudka ek data type bana liya hai           //Student is class
-//    String name;
-//    int rno;
-//    double cgpa;
-//}
+    public static class Student{ // khudka ek data type bana liya hai           //Student is class
+        String name;
+        int rno;
+        double cgpa;
+    }
 
     //Ye v kar skte hai
-//static class Student{ // khudka ek data type bana liya hai           //Student is class
-//    String name;
-//    int rno;
-//    double cgpa;
-//}
+    static class Student{ // khudka ek data type bana liya hai           //Student is class
+        String name;
+        int rno;
+        double cgpa;
+    }
 
     //Ye v kar skte hai
-//class Student{ // khudka ek data type bana liya hai           //Student is class
-//    String name;
-//    int rno;
-//    double cgpa;
-//}
+    class Student{ // khudka ek data type bana liya hai           //Student is class
+        String name;
+        int rno;
+        double cgpa;
+    }
 
  */
 
 public class UserDefinedDataTypes {
-    public static class Student{ // khudka ek data type bana liya hai           //Student is class
+    public static class Student{ // khudka ek data type bana liya hai           //Student is a class
         String name;
         int rno;
         double cgpa;
@@ -76,6 +76,5 @@ Scanner is a class
 sc is an object
 Note: Java ke under integer or primitive ko byReference pass nhi kar pate hai.
 In java, Integer datatype pass-by-value hota hai.
-
 
  */
