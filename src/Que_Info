@@ -373,14 +373,14 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 
 ============================================ 17th & 18th (Linked List) ======================================
 ----------------------------------------------- 17th (Linked List-I) ----------------------------------------
-1. NodeOfLinkedList
-2. DisplayList
-3. LinkedListDataStructure     => Revise again         *****
-4. DeleteNode  => LC.237. Delete Node in a Linked List
-5. Middle of Linked List ==>> https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1
-   Delete Middle of Linked List ==> https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1           =>H.W. =>Done
-   Kth from End of Linked List  ==> https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1
-6. L.C. 19. Remove Nth Node From End of List   =>H.W.       =>4:29:00
+1.1. NodeOfLinkedList
+  2. DisplayList
+  3. LinkedListDataStructure            *****       => Revise again
+2. DeleteNode  **                                   [LC.237. Delete Node in a Linked List]
+3.1. Middle of Linked List              ***         [https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1]
+  2. Delete Middle of Linked List       ***         [https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1 ]
+  3. Kth from End of Linked List        **          [https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1]
+  4. LC19_RemoveNthNodeFromEndOfList    **          [L.C.19. Remove Nth Node From End of List]          =>4:29:00
 7. L.C. 1721. Swapping Nodes in a Linked List
 8. Intersection_Of_Two_LL : => L.C. 160
 9. DetectLoop   [LC. 141. Linked List Cycle

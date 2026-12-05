@@ -1,0 +1,48 @@
+# Note: Recursive code ko kavi v null tak na jane de, null tak ane se pahle hi return kar do. like base case of linked-list:-
+if(head == null) return;
+
+
+# In Recursive code
+1. To print in normal => print then call
+System.out.print(head.val + " ");
+displayRec(head.next);
+
+2. To print in reverse => call then print
+displayRec(head.next);
+System.out.print(head.val + " ");
+
+
+# Note: Agar koe node null hai to uski value assign nhi kar skte hai, jisse uski na to koe value hogi aur na hi uska koe next variable hoga.
+Node n = null;
+n.val = 10;                         //NullPointerException: Cannot assign field "val" because "n" is null
+System.out.println(n.val);          //NullPointerException: Cannot read field "val" because "n" is null
+System.out.println(n.next);         //NullPointerException: Cannot read field "next" because "n" is null
+
+
+------------------ LinkedListDataStructure -------------
+Note: In LL head is never smaller than tail (head >= tail)
+Note: 1. For single node: Kavi v head and tail me se koe ek null nhi ho skta hai ya to dono hi null hoga ya dono ke pass value hogi. jab ek hi node hoga to tab wo ek node hi head v hoga nad tail v hoga.
+      2. LinkedList me multiple node ek node ko point kar skte hai but ek node multiple node ko point nhi kar skte hai. (Means, multiple node ka ek next ho skte hai but ek node ka multiple next nhi ho skte hai.)    (Means: ek node ka ek hi next hoga.)
+      3. Add karne se size++ hoti hai and delete karne se size-- hoti hai
+
+# Key difference:
+    First occurrence: if (temp.val == val) return idx;          Immediately return → first occurrence.
+    Last occurrence:  if (temp.val == val) lastIdx = idx;       Keep searching → last occurrence.       [isme ek [int lastIdx=-1] variable banana hoga]
+    To find All indexes where the value occurs: if (temp.val == val) indexes.add(idx);                  [where ArrayList<Integer> indexes = new ArrayList<>();       =>Isme ek ArrayList banana hoga jisme indexes add honge.]
+
+- Easy way to remember
+    Requirement	                What to do                                      logics
+    1. First occurrence	        return idx immediately                          if (temp.val == val) return idx;
+    2. Last occurrence	        Store/update lastIdx                            if (temp.val == val) lastIdx = idx;
+    3. All occurrences	        Store every matching idx in ArrayList           if (temp.val == val) indexes.add(idx);
+
+INSERTION IN SINGLY LINKED LIST
+    1. addAtHead()  -> TC: O(1), SC: O(1)
+    2. addAtTail()  -> TC: O(1), SC: O(1) (With tail pointer)
+    3. addAtIndex() -> TC: O(n), SC: O(1)
+    Note: Without tail pointer, addAtTail() -> O(n)
+
+    Important interview point:
+    - n = Number of nodes in Linked List.
+    - SC = O(1) means auxiliary space, excluding the newly created node.
+    - If we count the memory required for the new node, each insertion requires O(1) additional memory.
