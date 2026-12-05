@@ -1,4 +1,7 @@
 ////"Slow and fast approach" or "Tortoise and Hare Algorithm" or "Floyd's Cycle Detection Algorithm".
+////Que: print left middle/first middle element and element data.
+////middle/left middle/first middle
+////right middle/second middle
 //
 //package LinkedList;
 //
@@ -56,6 +59,10 @@
 //}
 //
 ///* Note: (fast != null) rahte hue (fast.next !=null) que? ==> Fast khud bhi exist karta ho And fast ka next node bhi exist karta ho, tabhi fast.next.next hoga. qki agar fast ka next null hua to fast.next.next means null.next ho jayegi and chuki null ka koe next nhi hota hai to NullPointerException error de dega.
+//for even: fast != null
+//for odd : fast.next !=null)
+
+
 //Solution Method1
 //Step 1. Find length of linked list
 //Step 2. Move to middle and find temp.data or value (keep temp at head)
@@ -63,6 +70,6 @@
 //Method2
 //1. slow and fast dono ko head par rkhege
 //2. Check karege fast and fast.next node dono ek sath exist hai ya nhi
-//   Agar hai to slow ko ek se age badhao, and fast ko 2 se age badhao. jisse falst null tak chala jayega and slow middle node tak hi pahuch pahega.
+//   Agar hai to slow ko ek se age badhao, and fast ko 2 se age badhao. jisse fast null tak chala jayega and slow middle node tak hi pahuch pahega.
 //3. so, then return middle node or it's data.
 // */
